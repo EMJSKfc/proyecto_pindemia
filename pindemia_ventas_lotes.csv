@@ -1,0 +1,121 @@
+id_registro,fecha,categoria,franquicia_tematica,canal_o_evento,unidades_vendidas,precio_unitario_mxn,costo_unitario_mxn,unidades_restantes,interacciones_sociales
+PND-073,2026-06-01,Pin 58mm,Fantasía,Feria/Festival,36.0,30.0,10.0,16,154
+PND-036,2026-06-07,Pin 58mm,Cultura pop,Venta directa,16.0,35.0,8.0,4,93
+PND-005,2026-06-08,Pin metálico,Fantasía,Venta directa,9.0,110.0,38.0,13,50
+PND-076,2026-06-08,Pin metálico,Mecha/Clásicos,Venta directa,16.0,120.0,42.0,9,74
+PND-113,2026-06-08,Póster,Cultura pop,Feria/Festival,16.0,85.0,22.0,15,134
+PND-096,2026-06-09,Póster,Fantasía,Feria/Festival,12.0,70.0,28.0,16,62
+PND-110,2026-06-09,Pin metálico,Shonen,Venta directa,16.0,110.0,38.0,11,190
+PND-027,2026-06-10,Póster,Cultura pop,Venta directa,5.0,70.0,28.0,1,21
+PND-044,2026-06-10,Póster,Fantasía,Feria/Festival,11.0,70.0,22.0,17,130
+PND-045,2026-06-11,Pin 58mm,Mecha/Clásicos,Venta directa,15.0,30.0,8.0,8,109
+PND-101,2026-06-12,Pin metálico,Cultura pop,Venta directa,5.0,120.0,32.0,6,41
+PND-097,2026-06-13,Pin metálico,Mecha/Clásicos,Venta directa,10.0,110.0,32.0,14,40
+PND-066,2026-06-15,Sticker,Shonen,Venta directa,15.0,30.0,8.0,3,125
+PND-007,2026-06-15,Pin metálico,Shonen,Pedido especial,10.0,95.0,42.0,4,98
+PND-042,2026-06-16,Póster,Cultura pop,Venta directa,4.0,70.0,28.0,4,47
+PND-103,2026-06-17,Sticker,Shonen,Feria/Festival,26.0,25.0,8.0,17,309
+PND-086,2026-06-19,Pin 58mm,Mecha/Clásicos,Pedido especial,22.0,30.0,8.0,14,103
+PND-038,2026-06-19,Sticker,Fantasía,Feria/Festival,21.0,30.0,8.0,12,85
+PND-079,2026-06-22,Sticker,Cultura pop,Venta directa,14.0,25.0,6.0,5,158
+PND-020,2026-06-24,Pin metálico,Mecha/Clásicos,Pedido especial,19.0,110.0,42.0,1,142
+PND-071,2026-06-25,Póster,Fantasía,Venta directa,4.0,85.0,22.0,6,21
+PND-105,2026-06-26,Pin metálico,Fantasía,Pedido especial,8.0,95.0,42.0,16,93
+PND-104,2026-06-29,Pin 58mm,Mecha/Clásicos,Venta directa,12.0,30.0,10.0,10,113
+PND-074,2026-06-30,Sticker,Mecha/Clásicos,Venta directa,11.0,30.0,6.0,16,79
+PND-057,2026-07-01,Pin 58mm,Cultura pop,Pedido especial,14.0,35.0,10.0,1,118
+PND-100,2026-07-01,Sticker,Fantasía,Feria/Festival,32.0,25.0,8.0,1,341
+PND-030,2026-07-05,Pin 58mm,Fantasía,Venta directa,11.0,35.0,10.0,17,99
+PND-032,2026-07-06,Pin 58mm,Mecha/Clásicos,Feria/Festival,29.0,30.0,10.0,12,287
+PND-094,2026-07-07,Sticker,Mecha/Clásicos,Feria/Festival,31.0,25.0,8.0,12,369
+PND-065,2026-07-08,Sticker,Shonen,Venta directa,10.0,25.0,6.0,14,107
+PND-006,2026-07-10,Sticker,Shonen,Venta directa,10.0,25.0,8.0,12,51
+PND-067,2026-07-13,Pin 58mm,Cultura pop,Venta directa,15.0,35.0,10.0,14,94
+PND-041,2026-07-19,Sticker,Mecha/Clásicos,Pedido especial,11.0,30.0,8.0,10,68
+PND-052,2026-07-21,Pin metálico,Shonen,Venta directa,7.0,110.0,32.0,14,63
+PND-095,2026-07-22,Pin metálico,Cultura pop,Pedido especial,8.0,120.0,38.0,14,45
+PND-082,2026-07-24,Sticker,Mecha/Clásicos,Venta directa,11.0,25.0,8.0,6,97
+PND-083,2026-07-24,Pin 58mm,Mecha/Clásicos,Pedido especial,14.0,35.0,8.0,14,85
+PND-022,2026-07-24,Pin 58mm,Shonen,Feria/Festival,23.0,30.0,10.0,3,246
+PND-053,2026-07-26,Póster,Mecha/Clásicos,Venta directa,6.0,70.0,28.0,13,46
+PND-114,2026-07-28,Sticker,Mecha/Clásicos,Feria/Festival,27.0,25.0,8.0,11,161
+PND-107,2026-07-28,Póster,Mecha/Clásicos,Feria/Festival,13.0,70.0,28.0,7,68
+PND-056,2026-07-29,Póster,Shonen,Pedido especial,4.0,70.0,28.0,8,18
+PND-003,2026-07-29,Pin 58mm,Cultura pop,Venta directa,13.0,35.0,8.0,11,105
+PND-063,2026-07-30,Pin metálico,Shonen,Venta directa,15.0,120.0,42.0,7,134
+PND-109,2026-07-30,Póster,Cultura pop,Feria/Festival,7.0,70.0,28.0,11,41
+PND-016,2026-07-30,Pin metálico,Shonen,Venta directa,17.0,95.0,32.0,1,162
+PND-085,2026-07-31,Sticker,Fantasía,Venta directa,6.0,25.0,6.0,5,52
+PND-018,2026-07-31,Pin 58mm,Cultura pop,Venta directa,12.0,30.0,10.0,16,101
+PND-024,2026-08-01,Sticker,Shonen,Feria/Festival,32.0,25.0,8.0,15,174
+PND-012,2026-08-01,Póster,Cultura pop,Venta directa,6.0,70.0,28.0,0,54
+PND-075,2026-08-02,Pin metálico,Cultura pop,Pedido especial,5.0,120.0,42.0,17,54
+PND-102,2026-08-02,Pin 58mm,Mecha/Clásicos,Pedido especial,21.0,30.0,10.0,17,243
+PND-004,2026-08-03,Pin 58mm,Shonen,Feria/Festival,25.0,30.0,8.0,14,236
+PND-119,2026-08-05,Pin 58mm,Cultura pop,Venta directa,10.0,35.0,8.0,7,106
+PND-029,2026-08-06,Sticker,Cultura pop,Pedido especial,5.0,30.0,6.0,1,21
+PND-093,2026-08-07,Sticker,Shonen,Venta directa,11.0,25.0,6.0,11,128
+PND-017,2026-08-07,Pin metálico,Shonen,Venta directa,11.0,120.0,42.0,14,87
+PND-061,2026-08-12,Sticker,Mecha/Clásicos,Venta directa,15.0,30.0,6.0,4,159
+PND-112,2026-08-16,Pin metálico,Fantasía,Venta directa,9.0,110.0,42.0,8,87
+PND-062,2026-08-17,Póster,Mecha/Clásicos,Pedido especial,4.0,85.0,22.0,8,40
+PND-049,2026-08-18,Pin 58mm,Mecha/Clásicos,Feria/Festival,33.0,30.0,8.0,16,261
+PND-089,2026-08-18,Sticker,Shonen,Venta directa,11.0,30.0,8.0,6,84
+PND-051,2026-08-19,Pin metálico,Fantasía,Feria/Festival,24.0,95.0,42.0,17,211
+PND-111,2026-08-19,Pin 58mm,Cultura pop,Feria/Festival,28.0,35.0,10.0,12,130
+PND-087,2026-08-19,Póster,Cultura pop,Feria/Festival,14.0,70.0,22.0,7,83
+PND-084,2026-08-20,Pin 58mm,Shonen,Venta directa,14.0,30.0,10.0,7,137
+PND-050,2026-08-23,Pin 58mm,Fantasía,Feria/Festival,23.0,35.0,8.0,10,105
+PND-048,2026-08-24,Sticker,Mecha/Clásicos,Venta directa,13.0,30.0,8.0,1,88
+PND-080,2026-08-24,Sticker,Shonen,Venta directa,9.0,25.0,6.0,5,88
+PND-077,2026-08-24,Pin metálico,Shonen,Pedido especial,55.0,95.0,38.0,11,281
+PND-021,2026-08-25,Pin 58mm,Fantasía,Feria/Festival,29.0,30.0,,9,306
+PND-026,2026-08-25,Pin metálico,Fantasía,Venta directa,7.0,120.0,32.0,4,50
+PND-010,2026-08-25,Póster,Fantasía,Feria/Festival,12.0,70.0,22.0,6,135
+PND-072,2026-08-27,Pin 58mm,Shonen,Feria/Festival,21.0,35.0,10.0,7,168
+PND-088,2026-08-28,Sticker,Mecha/Clásicos,Pedido especial,,25.0,8.0,6,28
+PND-106,2026-08-31,Sticker,Mecha/Clásicos,Venta directa,11.0,25.0,8.0,2,71
+PND-019,2026-09-03,Póster,Shonen,Venta directa,4.0,70.0,22.0,2,34
+PND-009,2026-09-04,Sticker,Shonen,Venta directa,,25.0,6.0,6,73
+PND-091,2026-09-04,Sticker,Mecha/Clásicos,Venta directa,6.0,25.0,8.0,11,54
+PND-117,2026-09-05,Sticker,Shonen,Pedido especial,15.0,25.0,8.0,3,148
+PND-081,2026-09-06,Sticker,Shonen,Venta directa,16.0,30.0,6.0,13,70
+PND-033,2026-09-07,Pin metálico,Shonen,Feria/Festival,15.0,95.0,38.0,3,61
+PND-120,2026-09-07,Sticker,Cultura pop,Pedido especial,12.0,25.0,8.0,14,104
+PND-090,2026-09-11,Pin metálico,Mecha/Clásicos,Venta directa,15.0,95.0,38.0,12,123
+PND-001,2026-09-11,Sticker,Mecha/Clásicos,Feria/Festival,18.0,25.0,6.0,10,138
+PND-008,2026-09-12,Pin metálico,Mecha/Clásicos,Venta directa,8.0,95.0,42.0,6,62
+PND-099,2026-09-15,Pin metálico,Shonen,Feria/Festival,21.0,120.0,42.0,10,245
+PND-068,2026-09-15,Pin metálico,Shonen,Venta directa,7.0,110.0,32.0,16,60
+PND-054,2026-09-17,Pin metálico,Mecha/Clásicos,Venta directa,9.0,120.0,42.0,16,51
+PND-070,2026-09-18,Pin metálico,Mecha/Clásicos,Pedido especial,6.0,120.0,38.0,8,29
+PND-023,2026-09-24,Pin 58mm,Mecha/Clásicos,Feria/Festival,25.0,35.0,10.0,4,136
+PND-040,2026-09-25,Póster,Cultura pop,Pedido especial,4.0,70.0,22.0,17,21
+PND-002,2026-09-25,Sticker,Cultura pop,Feria/Festival,26.0,25.0,8.0,11,108
+PND-025,2026-09-25,Sticker,Shonen,Feria/Festival,26.0,25.0,6.0,11,221
+PND-047,2026-09-26,Sticker,Fantasía,Pedido especial,11.0,30.0,8.0,14,81
+PND-031,2026-09-28,Sticker,Shonen,Pedido especial,11.0,30.0,8.0,2,131
+PND-078,2026-09-28,Póster,Mecha/Clásicos,Feria/Festival,12.0,70.0,28.0,6,68
+PND-092,2026-09-29,Sticker,Shonen,Venta directa,14.0,30.0,6.0,12,95
+PND-069,2026-09-30,Pin metálico,Mecha/Clásicos,Feria/Festival,25.0,95.0,38.0,4,296
+PND-039,2026-10-04,Pin metálico,Cultura pop,Feria/Festival,21.0,120.0,32.0,16,97
+PND-013,2026-10-04,Pin metálico,Cultura pop,Venta directa,11.0,110.0,42.0,2,95
+PND-118,2026-10-04,Póster,Cultura pop,Feria/Festival,13.0,70.0,28.0,1,102
+PND-055,2026-10-04,Pin metálico,Shonen,Venta directa,9.0,95.0,38.0,1,53
+PND-028,2026-10-06,Sticker,Cultura pop,Feria/Festival,26.0,30.0,6.0,10,299
+PND-046,2026-10-07,Pin metálico,Mecha/Clásicos,Pedido especial,14.0,95.0,32.0,7,58
+PND-015,2026-10-07,Sticker,Shonen,Venta directa,17.0,25.0,6.0,15,179
+PND-011,2026-10-07,Pin metálico,Fantasía,Venta directa,7.0,95.0,32.0,8,50
+PND-098,2026-10-11,Pin metálico,Fantasía,Venta directa,13.0,95.0,32.0,15,125
+PND-060,2026-10-12,Pin 58mm,Fantasía,Feria/Festival,23.0,35.0,10.0,0,117
+PND-064,2026-10-12,Pin 58mm,Mecha/Clásicos,Venta directa,18.0,35.0,,6,154
+PND-037,2026-10-14,Pin 58mm,Shonen,Pedido especial,20.0,30.0,8.0,3,140
+PND-058,2026-10-14,Pin 58mm,Shonen,Feria/Festival,25.0,35.0,10.0,0,247
+PND-059,2026-10-18,Pin metálico,Fantasía,Feria/Festival,18.0,110.0,32.0,12,148
+PND-115,2026-10-19,Pin 58mm,Mecha/Clásicos,Venta directa,12.0,30.0,10.0,11,101
+PND-035,2026-10-20,Pin 58mm,Shonen,Feria/Festival,31.0,30.0,8.0,16,149
+PND-043,2026-10-23,Pin metálico,Shonen,Feria/Festival,,95.0,32.0,14,39
+PND-108,2026-10-23,Pin metálico,Cultura pop,Feria/Festival,21.0,110.0,38.0,11,89
+PND-116,2026-10-24,Sticker,Shonen,Pedido especial,14.0,25.0,6.0,2,80
+PND-034,2026-10-25,Pin metálico,Mecha/Clásicos,Pedido especial,8.0,120.0,42.0,9,94
+PND-014,2026-10-25,Sticker,Mecha/Clásicos,Venta directa,40.0,30.0,6.0,6,459
